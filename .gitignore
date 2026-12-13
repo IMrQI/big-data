@@ -6,3 +6,4 @@ venv/
 *.log
 .ssh/
 data/dataset.csv
+results/batch.jsonl
